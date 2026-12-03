@@ -1,11 +1,13 @@
-# Certificaciones de Formación Adquiridas
-> **Note** Autor: Alejandro Sánchez Monzón
+# Certificados de formación
 
-Este repositorio alberga una variedad de certificaciones relacionadas con la programación backend y frontend. Las certificaciones abarcan tecnologías y lenguajes utilizados en el desarrollo de aplicaciones multiplataforma que he ido aprendiendo por mi cuenta o bajo diferentes instituciones.
+Archivo de cursos y certificaciones de Alejandro Sánchez Monzón, organizado por tema.
 
-Mi objetivo es plasmar un resumen de toda la información adquirida y, a su vez, utilizarlo como almacén para futuras ocasiones.
+| Área | Contenido |
+| --- | --- |
+| [Backend](backend/) | Java, Kotlin y APIs REST con Spring Boot. |
+| [Frontend](frontend/) | Angular, HTML y CSS. |
+| [Herramientas de desarrollo](dev-tools/) | [Certificación GitHub Copilot (GH-300)](dev-tools/github-copilot-gh-300.pdf). |
 
-Aquí se encuentran certificaciones que permiten fortalecer habilidades en el desarrollo de aplicaciones del lado del servidor (backend) y en la creación de interfaces de usuario (frontend). Cada certificación representa un logro en un área específica, ayudando a mejorar conocimientos y credenciales en el campo de la programación.
+## Licencia
 
-# Licencia
-Este repositorio y su contenido se encuentra bajo la licencia MIT, visible en [LICENSE](LICENSE).
+Consulta [LICENSE](LICENSE).
