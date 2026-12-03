@@ -1,14 +1,18 @@
-# Certificados de formación
+# Certificaciones técnicas
 
-Archivo de cursos y certificaciones de Alejandro Sánchez Monzón, organizado por tema.
+Selección de credenciales de Alejandro Sánchez Monzón.
 
-| Área | Contenido |
+## Certificaciones profesionales
+
+| Área | Credencial |
 | --- | --- |
-| [Datos](data/) | [Microsoft Fabric Data Engineer Associate (DP-700)](data/microsoft-fabric-data-engineer-dp-700.pdf). |
-| [Cloud](cloud/) | [AWS Certified Cloud Practitioner](cloud/aws-certified-cloud-practitioner.pdf). |
-| [Herramientas de desarrollo](dev-tools/) | [Certificación GitHub Copilot (GH-300)](dev-tools/github-copilot-gh-300.pdf). |
-| [Backend](backend/) | Java, Kotlin y APIs REST con Spring Boot. |
-| [Frontend](frontend/) | Angular, HTML y CSS. |
+| Datos | [Microsoft Fabric Data Engineer Associate (DP-700)](data/microsoft-fabric-data-engineer-dp-700.pdf) |
+| Herramientas de desarrollo | [GitHub Copilot (GH-300)](dev-tools/github-copilot-gh-300.pdf) |
+| Cloud | [AWS Certified Cloud Practitioner](cloud/aws-certified-cloud-practitioner.pdf) |
+
+## Formación técnica anterior
+
+- [Kotlin Developer for Backend (JetBrains)](backend/kotlin_developer.pdf)
 
 ## Licencia
 
